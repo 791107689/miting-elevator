@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.dylib
+*.dll
+.venv/
+.vscode/
+.idea/
+.DS_Store
+**/game/tmp*/
+**/game/work/
+**/game/cache_*.npz

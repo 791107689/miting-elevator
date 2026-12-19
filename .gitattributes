@@ -1,0 +1,4 @@
+# Keep the two upstream SHA256SUMS manifests valid on all platforms.
+* -text
+*.npz binary
+*.npy binary
