@@ -1,0 +1,32 @@
+tree 50 0 114996 12401 4.375670671463013
+ticks 50 new 0 total, bad pairs, triples with all pairs, bad triples [155906729         0 155906729      1341] time 6.702059030532837
+max degree 323 8 active 185 examples [[  8 171 269]
+ [  8 171 318]
+ [  8 171 435]
+ [  8 171 465]
+ [  8 171 466]
+ [  8 171 469]]
+tree 36 0 30873 856 0.3442714214324951
+ticks 36 new 0 total, bad pairs, triples with all pairs, bad triples [155906729         2 155904776     26742] time 2.2345752716064453
+max degree 2162 192 active 951 examples [[  0  79 394]
+ [  1  19  20]
+ [  1  19  60]
+ [  1  19  63]
+ [  1  19  68]
+ [  1  19  71]]
+tree 64 0 249037 37754 2.478123664855957
+ticks 64 new 0 total, bad pairs, triples with all pairs, bad triples [155906729         0 155906729        83] time 5.717437982559204
+max degree 25 63 active 46 examples [[ 18  23  63]
+ [ 18  23 344]
+ [ 18  63  74]
+ [ 18  63  78]
+ [ 18  63 190]
+ [ 18  63 292]]
+tree 26 0 3467 3 0.03230166435241699
+ticks 26 new 0 total, bad pairs, triples with all pairs, bad triples [155906729        10 155897004    481367] time 2.687825918197632
+max degree 25914 565 active 978 examples [[  0  22 136]
+ [  0  23 316]
+ [  0  23 325]
+ [  0  23 626]
+ [  0  23 631]
+ [  0  79 394]]
