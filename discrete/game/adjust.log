@@ -1,0 +1,5 @@
+size 2477 (2477, 289103) (2303, 2477)
+(205000, 49149) 262531 (2303, 49149)
+3 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+6 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact half! 6
